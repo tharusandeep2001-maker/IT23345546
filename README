@@ -1,0 +1,81 @@
+# Playwright Automation – Swift Translator (Singlish to Sinhala)
+
+## 📌 Project Overview
+This project contains automated functional and UI test cases for the website:
+
+https://www.swifttranslator.com/
+
+The automation is implemented using **Playwright** to evaluate:
+- Singlish → Sinhala transliteration accuracy
+- Robustness against incorrect or complex inputs
+- Real-time UI behavior of the application
+
+All test scenarios are designed according to the requirements specified in the assignment brief.
+
+---
+
+## 🧪 Technologies Used
+- Node.js
+- Playwright Test Framework
+- JavaScript
+- Visual Studio Code
+
+---
+
+## ⚙️ Prerequisites
+Before running the tests, ensure you have the following installed:
+- **Node.js** (LTS version recommended)
+- **npm** (comes with Node.js)
+- **Visual Studio Code** (or any code editor)
+
+---
+
+## 📥 Installation Steps
+1. Clone the repository:
+   ```bash
+   git clone <your-github-repository-link>
+
+## Navigate to the project directory
+cd IT23345546
+
+## Install project dependencies
+npm install
+
+## Install Playwright browsers
+npx playwright install
+
+## Run all test cases
+npx playwright test
+
+## Run a specific test case
+npx playwright test -g "Pos_Fun_0001"
+
+## Run tests in headed mode (browser visible)
+npx playwright test --headed
+
+📊 Test Reports
+
+## After executing the tests, generate and view the HTML report using:
+
+npx playwright show-report
+
+
+📁 Project Structure
+
+IT23345546
+│
+├─ tests/
+│   └─ translator.spec.js
+│
+├─ playwright.config.js
+├─ package.json
+├─ package-lock.json
+├─ README.md
+
+
+
+👤 Author
+
+Registration Number: IT23345546
+Module: IT3040 – IT Project Management
+Semester: Year 3 – Semester 2
